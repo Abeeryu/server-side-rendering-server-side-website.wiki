@@ -10,9 +10,13 @@ We hebben de briefing van de opdrachtgever gekregen om het Ontwerpen en bouwen v
 [Link ernaar](https://docs.google.com/document/d/113C6I_fCrS5Vt2whuVcnBmZh7xV5hFLcrwEBGxhp6og/edit)
 
 1. Voor welke organisatie ga je de opdracht uitvoeren? Belangrijke data?
+
 We gaan deze opdracht voor de Oba bibliotheek uitvoeren.
-Ons contactpersoon is: Mark Vos, [m.vos@oba.nl](mailto:m.vos@oba.nl), 06 345 004 14 
-Datum van aanvraag: 04/03/2024.
+
+Ons contactpersoon is: Mark Vos, [m.vos@oba.nl](mailto:m.vos@oba.nl), 06 345 004 14
+
+Datum van aanvraag: 04/03/2024
+
 Datum van oplevering: 14/03/2024
 
 2. Wie is de opdrachtgever?
