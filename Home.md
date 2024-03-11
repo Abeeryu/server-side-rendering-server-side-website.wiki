@@ -34,13 +34,15 @@ We houden de huisstijl aan die wij hebben gekregen van OBA
 
 Alle details van de overzichtspagina zijn ook in de sitemap vermeld.
 
+### Feedback dat we hebben gekregen over debriefing
+
 ### Sitemap:
 
 We hebben een sitemap op Figma gemaakt.
 
 [Figma Link](https://www.figma.com/file/19f0Hv3iGcz07cDrfJgpWO/sitemap-oba?type=design&node-id=0-1&mode=design&t=FNUzUbgaeNzUXIZq-0)
 
-<img width="1215" alt="Schermafbeelding 2024-03-04 om 13 10 55 (1)" src="https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/d9fe4000-c4a8-49ab-885c-1089c60a36ff">
+<img width="800" alt="Schermafbeelding 2024-03-04 om 13 10 55 (1)" src="https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/40080811-5d9f-418f-9e50-ba54875c6304">
 
 ### Mindmap:
 
@@ -48,7 +50,7 @@ We hebben daarna een mindmap gemaakt.
 
 [Miro Link](https://miro.com/app/board/uXjVNlFSN24=/)
 
-![Screenshot 2024-03-11 150023](https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/98b6a23e-c8d9-4c94-9ef2-ed95020b3319)
+![Screenshot 2024-03-11 150023](https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/d75e2f8d-4725-477f-a057-5abb247a90bc)
 
 # Woensdag 06/03/2024
 
@@ -63,6 +65,12 @@ We hebben vandaag begonnen met het maken van een UML diagram.
 Een UML diagram is een manier om systemen en software te visualiseren met behulp van Unified Modeling Language (UML). Developers maken UML-diagrammen om inzicht te krijgen in de ontwerpen, codearchitectuur en implementatie van complexe softwaresystemen.
 
 Voor deze opdracht schets je de Node-code van de routes, welke data wordt geladen en doorgegeven, zodat het duidelijk is hoe de server-side code werkt. Bedenk zelf een gestructureerde manier van het tekenen van alle elementen, lijnen en annotaties.
+
+Opdracht:
+
+<img width="600" alt="Image (1)" src="https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/56d6fe81-8c19-4a65-831a-f3f90a2b6fb9">
+
+
 
 
 
