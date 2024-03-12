@@ -66,9 +66,7 @@ Een UML diagram is een manier om systemen en software te visualiseren met behulp
 
 Voor deze opdracht schets je de Node-code van de routes, welke data wordt geladen en doorgegeven, zodat het duidelijk is hoe de server-side code werkt. Bedenk zelf een gestructureerde manier van het tekenen van alle elementen, lijnen en annotaties.
 
-Opdracht:
-
-<img width="600" alt="Image (1)" src="https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/56d6fe81-8c19-4a65-831a-f3f90a2b6fb9">
+![MicrosoftTeams-image (41)](https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/6994c82f-d89b-4988-8309-2958c92009b6)
 
 
 
