@@ -70,7 +70,7 @@ Voor deze opdracht schets je de Node-code van de routes, welke data wordt gelade
 
 # Donderdag 07/03/2024
 
-De routes die ik heb geschreven.
+De routes die ik heb gemaakt.
 
 ![Screenshot 2024-03-13 100019](https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/24f6f9c0-d18f-401c-a201-d1ddda5ef211)
 
