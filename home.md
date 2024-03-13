@@ -1,6 +1,6 @@
 Welcome to server side rendering-server side website wiki! Ik heb in deze wiki de process van Ontwerpen en ontwikkelen van een server-side website voor mijn opdrachtgever OBA.
 
-Mijn team:
+**Mijn team:**
 
 1. Akiko Schermer
 2. Alisa Afanasieva
