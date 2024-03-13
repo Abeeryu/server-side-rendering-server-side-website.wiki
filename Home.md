@@ -68,6 +68,11 @@ Voor deze opdracht schets je de Node-code van de routes, welke data wordt gelade
 
 ![MicrosoftTeams-image (41)](https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/6994c82f-d89b-4988-8309-2958c92009b6)
 
+# Donderdag 07/03/2024
+
+De routes die ik heb geschreven.
+
+![Screenshot 2024-03-13 100019](https://github.com/Abeeryu/server-side-rendering-server-side-website/assets/144008500/24f6f9c0-d18f-401c-a201-d1ddda5ef211)
 
 
 
